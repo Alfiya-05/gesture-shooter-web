@@ -3,19 +3,18 @@
 <head>
 <title>Gesture Shooter</title>
 <link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:,">
 </head>
 
 <body>
 
 <h1>Gesture Shooter 🎯</h1>
+<p>Point with your index finger to aim. Tap thumb to shoot.</p>
 
-<video id="video" autoplay></video>
-<canvas id="gameCanvas"></canvas>
+<video id="video" autoplay playsinline></video>
+<canvas id="canvas"></canvas>
 
-<script src="https://cdn.jsdelivr.net/npm/@mediapipe/hands/hands.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/@mediapipe/camera_utils/camera_utils.js"></script>
-
-<script src="script.js"></script>
+<script type="module" src="script.js"></script>
 
 </body>
 </html>
