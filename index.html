@@ -1,20 +1,35 @@
 <!DOCTYPE html>
 <html>
 <head>
-<title>Gesture Shooter</title>
-<link rel="stylesheet" href="style.css">
-<link rel="icon" href="data:,">
+  <title>Gesture Shooter</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="data:,">
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&display=swap" rel="stylesheet">
 </head>
 
 <body>
 
-<h1>Gesture Shooter 🎯</h1>
-<p>Point with your index finger to aim. Tap thumb to shoot.</p>
+  <div id="start-screen">
+    <canvas id="bg-canvas"></canvas> 
+    
+    <button id="sound-toggle">🔊</button>
+    
+    <div class="content">
+      <h1 class="title">Gesture Shooter 🎯</h1>
+      <div class="instructions">
+        <p>👉 Move your index finger to aim</p>
+        <p>🔫 Tap your thumb to shoot</p>
+      </div>
+      <button id="start-btn">START GAME</button>
+    </div>
+  </div>
 
-<video id="video" autoplay playsinline></video>
-<canvas id="canvas"></canvas>
+  <video id="video" autoplay playsinline></video>
+  <div id="game-container">
+    <canvas id="canvas"></canvas>
+  </div>
 
-<script type="module" src="script.js"></script>
+  <script type="module" src="script.js"></script>
 
 </body>
 </html>
